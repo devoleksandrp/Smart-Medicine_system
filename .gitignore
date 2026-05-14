@@ -1,0 +1,12 @@
+# Артефакти збірки .NET
+bin/
+obj/
+
+# Файли середовища Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+
+# Згенеровані під час роботи програми файли
+history.txt
