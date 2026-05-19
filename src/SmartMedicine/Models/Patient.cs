@@ -10,10 +10,14 @@ namespace SmartMedicine.Models
 
         public int Id { get; private set; }
 
+        // Електронна карта хворого (композиція)
+        public MedicalCard Card { get; private set; }
+
         public Patient(string fullName, int age, Gender gender)
             : base(fullName, age, gender)
         {
             Id = ++_counter;
+            Card = new MedicalCard(this);
         }
 
         public override string GetRole()
