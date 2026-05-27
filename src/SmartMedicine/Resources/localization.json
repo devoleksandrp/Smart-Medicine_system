@@ -1,0 +1,13 @@
+{
+  "app.title": { "uk": "Система Smart-медицина", "en": "Smart Medicine System" },
+  "menu.header": { "uk": "Головне меню", "en": "Main menu" },
+  "menu.patients": { "uk": "Список пацієнтів", "en": "Patients list" },
+  "menu.schedule": { "uk": "Записати на прийом", "en": "Schedule appointment" },
+  "menu.diagnose": { "uk": "Поставити діагноз", "en": "Make a diagnosis" },
+  "menu.recommend": { "uk": "Рекомендувати лікування", "en": "Recommend treatment" },
+  "menu.history": { "uk": "Історія хвороби", "en": "Medical history" },
+  "menu.exit": { "uk": "Вихід", "en": "Exit" },
+  "reminder.text": { "uk": "Нагадування: у вас запис на прийом", "en": "Reminder: you have an appointment" },
+  "diagnosis.result": { "uk": "Ймовірний діагноз", "en": "Probable diagnosis" },
+  "treatment.best": { "uk": "Оптимальні ліки за критерієм ціна-якість", "en": "Best medication by price-quality" }
+}
