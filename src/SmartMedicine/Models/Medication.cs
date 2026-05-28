@@ -22,11 +22,11 @@ namespace SmartMedicine.Models
             get { return Price / Quality; }
         }
 
-        // Порівняння за ціною (потребує уточнення)
+        // Порівняння за співвідношенням ціна-якість
         public int CompareTo(Medication other)
         {
             if (other == null) return 1;
-            return Price.CompareTo(other.Price);
+            return PriceQualityRatio.CompareTo(other.PriceQualityRatio);
         }
 
         public override string ToString()
