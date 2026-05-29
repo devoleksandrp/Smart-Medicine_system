@@ -31,6 +31,8 @@ namespace SmartMedicine.Services
                 throw new InvalidAppointmentException("Не вказано пацієнта");
             if (doctor == null)
                 throw new InvalidAppointmentException("Не вказано лікаря");
+            if (date < DateTime.Now)
+                throw new InvalidAppointmentException("Неможливо записатися на минулу дату");
 
             Appointment appointment = new Appointment(patient, doctor, date);
             _appointments.Add(appointment);
