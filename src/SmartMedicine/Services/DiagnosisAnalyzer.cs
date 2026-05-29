@@ -26,6 +26,10 @@ namespace SmartMedicine.Services
 
             foreach (Disease disease in _knownDiseases)
             {
+                // Пропускаємо хвороби без описаних симптомів
+                if (disease.TypicalSymptoms.Count == 0)
+                    continue;
+
                 int matches = 0;
                 foreach (Symptom symptom in symptoms)
                 {
