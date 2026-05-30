@@ -6,7 +6,6 @@ using SmartMedicine.Services;
 using SmartMedicine.Events;
 using SmartMedicine.Exceptions;
 using SmartMedicine.Localization;
-using SmartMedicine.Helpers;
 
 namespace SmartMedicine
 {
@@ -28,7 +27,6 @@ namespace SmartMedicine
             // Ініціалізація системи та демонстраційних даних
             _system = new SmartMedicineSystem();
             DataSeeder.Seed(_system);
-            DebugLogger.Log("Систему ініціалізовано: пацієнтів=" + _system.Patients.Count);
 
             // Підписка на події системи
             _system.Scheduler.OnReminder += Scheduler_OnReminder;
