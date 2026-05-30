@@ -8,6 +8,7 @@
   "menu.history": { "uk": "Історія хвороби", "en": "Medical history" },
   "menu.exit": { "uk": "Вихід", "en": "Exit" },
   "reminder.text": { "uk": "Нагадування: у вас запис на прийом", "en": "Reminder: you have an appointment" },
+  "critical.warning": { "uk": "УВАГА! Критичний стан пацієнта", "en": "WARNING! Patient critical condition" },
   "diagnosis.result": { "uk": "Ймовірний діагноз", "en": "Probable diagnosis" },
   "treatment.best": { "uk": "Оптимальні ліки за критерієм ціна-якість", "en": "Best medication by price-quality" }
 }
